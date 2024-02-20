@@ -1,8 +1,8 @@
-# Welcome to InnTutors
+# Welcome to ITutors
 
 ## Overview
 
-InnTutors is an innovative online platform designed to connect students with qualified tutors for personalized learning experiences. Our mission is to make quality education accessible to all by offering convenient, affordable, and effective tutoring services.
+ITutors is an innovative online platform designed to connect students with qualified tutors for personalized learning experiences. Our mission is to make quality education accessible to all by offering convenient, affordable, and effective tutoring services.
 
 ## Key Features
 
